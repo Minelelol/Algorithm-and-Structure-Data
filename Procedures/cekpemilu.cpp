@@ -12,7 +12,7 @@ void cekpemilu (wni * w) {
         cout << "Boleh ikut pemilu" << endl;
     }
     else {
-        // Probably a good thing lmao, who willingly wants to become a citizen of this country unless you're fucking rich or a pedophiles that owns an island or two.
+        // I'm fucking retardeeeeeeeeeeeeeeeedddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd.
         cout << "Tidak boleh ikut pemilu" << endl;
     }
 }
